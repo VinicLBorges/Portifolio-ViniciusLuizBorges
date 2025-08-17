@@ -1,0 +1,105 @@
+ /* Reset básico */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #F4F7FA;
+}
+
+/* Aplicação do  Grid*/
+.container {
+    display: grid;
+}
+
+/*Header*/
+header {
+    grid-column-start: 1;
+    grid-column-end: 12;
+    background-color:#AED6F1;
+    color: #1B2631;
+    text-align: center;
+}
+
+/*Menu*/
+.menu{
+    grid-column-start: 6;
+    grid-column-end: 12;
+    justify-content: center;
+    gap: 20px;
+    background-color: #E5E8EC;
+}
+
+/*Lista do navegador*/
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+}
+
+/*Item Lista do navegador*/
+nav ul li {
+    margin: 0 1rem;
+}
+
+/*Link dos itens da lista do navegador*/
+nav ul li a {
+    color:#3498DB;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+}
+
+/*Evento ao passar o mouse por cima dos links dos itens da lista do navegador*/
+nav ul li a:hover {
+    background-color:#AED6F1;
+    border-radius: 4px;
+}
+
+/*Seções*/
+section {
+    padding: 2rem;
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    margin-top: 1rem;
+    border-radius: 8px;
+    color: #1B2631;
+}
+
+/*Sub Titulo*/
+h2 {
+    margin-bottom: 1rem;
+    color: #AED6F1;
+}
+
+/*Links do Portifolio*/
+.link_portifolio{
+    color: #2874A6;
+}
+
+/* Caixas de textos da seção de contato */
+form input, form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Botão da seção de contato */
+form button {
+    background-color: #AED6F1;
+    color: #1B2631;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/*Evento ao passar o mouse por cima do botão da seção de contato*/
+form button:hover {
+    background-color: #a5cae5;            
+}
